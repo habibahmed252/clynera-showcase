@@ -12,7 +12,29 @@ Clynera is a free web tool that cleans CSV and Excel files. It finds the problem
 
 > This repository is a product showcase. It holds the description, screenshots and images of Clynera. The source code is private.
 
-![Clynera home page](assets/screenshots/homepage.jpg)
+## Screenshots
+
+| Home | Log in or create an account |
+|---|---|
+| ![Home](assets/screenshots/homepage.jpg) | ![Login](assets/screenshots/login.jpg) |
+
+| Upload | Cleanliness score |
+|---|---|
+| ![Upload](assets/screenshots/upload.jpg) | ![Score](assets/screenshots/cleanliness-score.jpg) |
+
+| Issues with suggested fixes | Result: before and after |
+|---|---|
+| ![Issues](assets/screenshots/issues-and-fixes.jpg) | ![Result](assets/screenshots/result-before-after.jpg) |
+
+| Operation log, with undo per step | What changed, and the generated code |
+|---|---|
+| ![Log](assets/screenshots/operation-log.jpg) | ![Changes](assets/screenshots/changes-and-code.jpg) |
+
+| FAQ | Before and after example |
+|---|---|
+| ![FAQ](assets/screenshots/faq.jpg) | ![Before and after](assets/screenshots/before-after-example.jpg) |
+
+All screenshots use a made-up sample file.
 
 ## Highlights
 
@@ -45,22 +67,6 @@ More detail: [docs/workflow.md](docs/workflow.md).
 | Demo | [demo/demo-video.md](demo/demo-video.md), [demo/demo-links.md](demo/demo-links.md) |
 | Roadmap | [roadmap/future-plans.md](roadmap/future-plans.md) |
 | Changelog | [CHANGELOG.md](CHANGELOG.md) |
-
-## Screenshots
-
-| Upload | Cleanliness score |
-|---|---|
-| ![Upload](assets/screenshots/upload.jpg) | ![Score](assets/screenshots/cleanliness-score.jpg) |
-
-| Issues with suggested fixes | Result: before and after |
-|---|---|
-| ![Issues](assets/screenshots/issues-and-fixes.jpg) | ![Result](assets/screenshots/result-before-after.jpg) |
-
-| Operation log, with undo per step | What changed, and the generated code |
-|---|---|
-| ![Log](assets/screenshots/operation-log.jpg) | ![Changes](assets/screenshots/changes-and-code.jpg) |
-
-All screenshots use a made-up sample file.
 
 ## Status
 
